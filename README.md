@@ -1,1 +1,0 @@
-# okyonusak-nt-lar-
